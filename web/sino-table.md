@@ -164,5 +164,5 @@
 | /dʒ/ | [イ](https://en.wiktionary.org/wiki/%E3%82%A4), [扌](https://en.wiktionary.org/wiki/%E6%89%8C#Translingual), [于](https://en.wiktionary.org/wiki/%F0%A0%82%8C#Translingual) |
 | /tʃ/ | |
 | /l/ | |
-| /m/ | [マ](https://en.wikipedia.org/wiki/Ma_(kana)), [氺](https://en.wiktionary.org/wiki/%E6%B0%BA#Translingual), [氵](https://en.wiktionary.org/wiki/%E6%B0%B5) |
+| /m/ | [マ](https://en.wikipedia.org/wiki/Ma_(kana)), [氺](https://en.wiktionary.org/wiki/%E6%B0%BA#Translingual), [氵](https://en.wiktionary.org/wiki/%E6%B0%B5), [𠫓](https://en.wiktionary.org/wiki/%F0%A0%AB%93#Translingual) |
 | /n/ | |
