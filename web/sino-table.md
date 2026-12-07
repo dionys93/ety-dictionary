@@ -16,7 +16,7 @@
 | L | [Egyptian: shepherd's staff](https://en.wikipedia.org/wiki/L) | [杖](https://en.wiktionary.org/wiki/%E6%9D%96) |
 | M | [Egyptian: water](https://en.wikipedia.org/wiki/M) | [水](https://en.wiktionary.org/wiki/%E6%B0%B4) |
 | N | [Egyptian: snake](https://en.wikipedia.org/wiki/N) | [蛇](https://en.wiktionary.org/wiki/%E8%9B%87), 巳 |
-| O | [Egyptian: eye](https://en.wikipedia.org/wiki/O) | 目, 眼 |
+| O | [Egyptian: eye](https://en.wikipedia.org/wiki/O) | [目](https://en.wikipedia.org/wiki/Radical_109), 眼 |
 | P | [Egyptian: mouth](https://en.wikipedia.org/wiki/P) | 口, 嘴 |
 | Q | [Egyptian: eye of a needle, knot](https://en.wikipedia.org/wiki/Q) | 针鼻儿, 針の穴 |
 | R | [Egyptian: head](https://en.wikipedia.org/wiki/R) | 头, 頭 |
@@ -146,12 +146,12 @@
 | /i/ | [イ](https://en.wiktionary.org/wiki/%E3%82%A4), [扌](https://en.wiktionary.org/wiki/%E6%89%8C#Translingual), [于](https://en.wiktionary.org/wiki/%F0%A0%82%8C#Translingual) |
 | /ə/ | |
 | /ɑ/ | |
-| /ɔ/ | |
+| /ɔ/ | [白](https://en.wiktionary.org/wiki/%E7%99%BD), [勹](https://en.wiktionary.org/wiki/%E5%8B%B9#Translingual) |
 | /ʊ/ | |
 | /u/ | | 
 | /eɪ/ | |
 | /aɪ/ | |
-| /oʊ/ | |
+| /oʊ/ | オ |
 | /ɔɪ/ | |
 | /æʊ/ | |
 | /b/ | [万](https://en.wiktionary.org/wiki/%E4%B8%87), [宀](https://en.wiktionary.org/wiki/%E5%AE%80#Translingual) |
