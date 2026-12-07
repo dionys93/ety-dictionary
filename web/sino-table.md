@@ -167,3 +167,5 @@
 | /l/ | |
 | /m/ | [ㅁ](https://en.wiktionary.org/wiki/%E3%85%81), [マ](https://en.wikipedia.org/wiki/Ma_(kana)), [氺](https://en.wiktionary.org/wiki/%E6%B0%BA#Translingual), [氵](https://en.wiktionary.org/wiki/%E6%B0%B5), [𠫓](https://en.wiktionary.org/wiki/%F0%A0%AB%93#Translingual) |
 | /n/ | [ヒ](https://en.wiktionary.org/wiki/%E3%83%92), [ㄴ](https://en.wiktionary.org/wiki/%E3%84%B4) |
+| /s/ | |
+| /z/ | |
