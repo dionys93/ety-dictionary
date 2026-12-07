@@ -17,7 +17,7 @@
 | M | [Egyptian: water](https://en.wikipedia.org/wiki/M) | [水](https://en.wiktionary.org/wiki/%E6%B0%B4) |
 | N | [Egyptian: snake](https://en.wikipedia.org/wiki/N) | [蛇](https://en.wiktionary.org/wiki/%E8%9B%87), 巳 |
 | O | [Egyptian: eye](https://en.wikipedia.org/wiki/O) | [目](https://en.wikipedia.org/wiki/Radical_109), 眼 |
-| P | [Egyptian: mouth](https://en.wikipedia.org/wiki/P) | 口, 嘴 |
+| P | [Egyptian: mouth](https://en.wikipedia.org/wiki/P) | [口](https://en.wikipedia.org/wiki/Radical_30), 嘴 |
 | Q | [Egyptian: eye of a needle, knot](https://en.wikipedia.org/wiki/Q) | 针鼻儿, 針の穴 |
 | R | [Egyptian: head](https://en.wikipedia.org/wiki/R) | 头, 頭 |
 | S | [Proto-Sinaitic: tooth](https://en.wikipedia.org/wiki/S) | 牙齿, 歯|
@@ -155,7 +155,7 @@
 | /ɔɪ/ | |
 | /æʊ/ | |
 | /b/ | [万](https://en.wiktionary.org/wiki/%E4%B8%87), [宀](https://en.wiktionary.org/wiki/%E5%AE%80#Translingual) |
-| /p/ | |
+| /p/ | [ㅁ](https://en.wiktionary.org/wiki/%E3%85%81) |
 | /g/ | [ㄢ](https://en.wiktionary.org/wiki/%E3%84%A2), [ㄱ](https://en.wiktionary.org/wiki/%E3%84%B1) |
 | /k/ | [カ](https://en.wiktionary.org/wiki/%E3%82%AB) |
 | /h/ | [冊](https://en.wiktionary.org/wiki/%E5%86%8A), [册](https://en.wiktionary.org/wiki/%E5%86%8C), [日](https://en.wiktionary.org/wiki/%E6%97%A5#Translingual), [ホ](https://en.wiktionary.org/wiki/%E3%83%9B) |
@@ -164,5 +164,5 @@
 | /dʒ/ | [イ](https://en.wiktionary.org/wiki/%E3%82%A4), [扌](https://en.wiktionary.org/wiki/%E6%89%8C#Translingual), [于](https://en.wiktionary.org/wiki/%F0%A0%82%8C#Translingual) |
 | /tʃ/ | |
 | /l/ | |
-| /m/ | [マ](https://en.wikipedia.org/wiki/Ma_(kana)), [氺](https://en.wiktionary.org/wiki/%E6%B0%BA#Translingual), [氵](https://en.wiktionary.org/wiki/%E6%B0%B5), [𠫓](https://en.wiktionary.org/wiki/%F0%A0%AB%93#Translingual) |
+| /m/ | [ㅁ](https://en.wiktionary.org/wiki/%E3%85%81), [マ](https://en.wikipedia.org/wiki/Ma_(kana)), [氺](https://en.wiktionary.org/wiki/%E6%B0%BA#Translingual), [氵](https://en.wiktionary.org/wiki/%E6%B0%B5), [𠫓](https://en.wiktionary.org/wiki/%F0%A0%AB%93#Translingual) |
 | /n/ | [ヒ](https://en.wiktionary.org/wiki/%E3%83%92), [ㄴ](https://en.wiktionary.org/wiki/%E3%84%B4) |
