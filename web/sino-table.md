@@ -13,7 +13,7 @@
 | I | [Egyptian: arm](https://en.wikipedia.org/wiki/I) | [手](https://en.wiktionary.org/wiki/%E6%89%8B)臂 |
 | J | [Egyptian: arm](https://en.wikipedia.org/wiki/J) | 手臂 |
 | K | [Egyptian: hand](https://en.wikipedia.org/wiki/K) | 手 |
-| L | [Egyptian: shepherd's staff](https://en.wikipedia.org/wiki/L) | 杖 |
+| L | [Egyptian: shepherd's staff](https://en.wikipedia.org/wiki/L) | [杖](https://en.wiktionary.org/wiki/%E6%9D%96) |
 | M | [Egyptian: water](https://en.wikipedia.org/wiki/M) | 水 |
 | N | [Egyptian: snake](https://en.wikipedia.org/wiki/N) | 蛇, 巳 |
 | O | [Egyptian: eye](https://en.wikipedia.org/wiki/O) | 目, 眼 |
@@ -156,10 +156,13 @@
 | /æʊ/ | |
 | /b/ | [万](https://en.wiktionary.org/wiki/%E4%B8%87), [宀](https://en.wiktionary.org/wiki/%E5%AE%80#Translingual) |
 | /p/ | |
-| /g/ | [ㄢ](https://en.wiktionary.org/wiki/%E3%84%A2) |
-| /k/ | [ㄱ](https://en.wiktionary.org/wiki/%E3%84%B1) |
+| /g/ | [ㄢ](https://en.wiktionary.org/wiki/%E3%84%A2), [ㄱ](https://en.wiktionary.org/wiki/%E3%84%B1) |
+| /k/ | [カ](https://en.wiktionary.org/wiki/%E3%82%AB) |
 | /h/ | [冊](https://en.wiktionary.org/wiki/%E5%86%8A), [册](https://en.wiktionary.org/wiki/%E5%86%8C), [日](https://en.wiktionary.org/wiki/%E6%97%A5#Translingual), [ホ](https://en.wiktionary.org/wiki/%E3%83%9B) |
 | /d/ | [⺈](https://en.wiktionary.org/wiki/%E2%BA%88#Translingual), [刀](https://en.wiktionary.org/wiki/%E5%88%80#Translingual), [田](https://en.wiktionary.org/wiki/%E7%94%B0#Translingual), [𠂉](https://en.wiktionary.org/wiki/%F0%A0%82%89#Translingual) |
 | /t/ | |
 | /dʒ/ | [イ](https://en.wiktionary.org/wiki/%E3%82%A4), [扌](https://en.wiktionary.org/wiki/%E6%89%8C#Translingual), [于](https://en.wiktionary.org/wiki/%F0%A0%82%8C#Translingual) |
 | /tʃ/ | |
+| /l/ | |
+| /m/ | [マ](https://en.wikipedia.org/wiki/Ma_(kana)), [氺](https://en.wiktionary.org/wiki/%E6%B0%BA#Translingual), [氵](https://en.wiktionary.org/wiki/%E6%B0%B5) |
+| /n/ | |
