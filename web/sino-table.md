@@ -14,8 +14,8 @@
 | J | [Egyptian: arm](https://en.wikipedia.org/wiki/J) | 手臂 |
 | K | [Egyptian: hand](https://en.wikipedia.org/wiki/K) | 手 |
 | L | [Egyptian: shepherd's staff](https://en.wikipedia.org/wiki/L) | [杖](https://en.wiktionary.org/wiki/%E6%9D%96) |
-| M | [Egyptian: water](https://en.wikipedia.org/wiki/M) | 水 |
-| N | [Egyptian: snake](https://en.wikipedia.org/wiki/N) | 蛇, 巳 |
+| M | [Egyptian: water](https://en.wikipedia.org/wiki/M) | [水](https://en.wiktionary.org/wiki/%E6%B0%B4) |
+| N | [Egyptian: snake](https://en.wikipedia.org/wiki/N) | [蛇](https://en.wiktionary.org/wiki/%E8%9B%87), 巳 |
 | O | [Egyptian: eye](https://en.wikipedia.org/wiki/O) | 目, 眼 |
 | P | [Egyptian: mouth](https://en.wikipedia.org/wiki/P) | 口, 嘴 |
 | Q | [Egyptian: eye of a needle, knot](https://en.wikipedia.org/wiki/Q) | 针鼻儿, 針の穴 |
@@ -165,4 +165,4 @@
 | /tʃ/ | |
 | /l/ | |
 | /m/ | [マ](https://en.wikipedia.org/wiki/Ma_(kana)), [氺](https://en.wiktionary.org/wiki/%E6%B0%BA#Translingual), [氵](https://en.wiktionary.org/wiki/%E6%B0%B5), [𠫓](https://en.wiktionary.org/wiki/%F0%A0%AB%93#Translingual) |
-| /n/ | |
+| /n/ | [ヒ](https://en.wiktionary.org/wiki/%E3%83%92), [ㄴ](https://en.wiktionary.org/wiki/%E3%84%B4) |
