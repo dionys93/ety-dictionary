@@ -147,8 +147,8 @@
 | /ə/ | |
 | /ɑ/ | |
 | /ɔ/ | [白](https://en.wiktionary.org/wiki/%E7%99%BD), [勹](https://en.wiktionary.org/wiki/%E5%8B%B9#Translingual) |
-| /ʊ/ | |
-| /u/ | | 
+| /ʊ/ | [ウ](https://en.wikipedia.org/wiki/U_(kana)) |
+| /u/ | [勹](https://en.wiktionary.org/wiki/%E5%8B%B9#Translingual),  | 
 | /eɪ/ | |
 | /aɪ/ | |
 | /oʊ/ | オ |
@@ -156,8 +156,8 @@
 | /æʊ/ | |
 | /b/ | [万](https://en.wiktionary.org/wiki/%E4%B8%87), [宀](https://en.wiktionary.org/wiki/%E5%AE%80#Translingual) |
 | /p/ | [ㅁ](https://en.wiktionary.org/wiki/%E3%85%81) |
-| /g/ | [ㄢ](https://en.wiktionary.org/wiki/%E3%84%A2), [ㄱ](https://en.wiktionary.org/wiki/%E3%84%B1) |
-| /k/ | [カ](https://en.wiktionary.org/wiki/%E3%82%AB) |
+| /g/ | [ㄢ](https://en.wiktionary.org/wiki/%E3%84%A2) |
+| /k/ | [カ](https://en.wiktionary.org/wiki/%E3%82%AB), [フ](https://en.wiktionary.org/wiki/%E3%83%95) |
 | /kw/ | ク |
 | /h/ | [冊](https://en.wiktionary.org/wiki/%E5%86%8A), [册](https://en.wiktionary.org/wiki/%E5%86%8C), [日](https://en.wiktionary.org/wiki/%E6%97%A5#Translingual), [ホ](https://en.wiktionary.org/wiki/%E3%83%9B) |
 | /d/ | [⺈](https://en.wiktionary.org/wiki/%E2%BA%88#Translingual), [刀](https://en.wiktionary.org/wiki/%E5%88%80#Translingual), [田](https://en.wiktionary.org/wiki/%E7%94%B0#Translingual), [㇆](https://en.wiktionary.org/wiki/%E3%87%86) |
