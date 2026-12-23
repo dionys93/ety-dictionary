@@ -165,7 +165,7 @@
 | /dʒ/ | [イ](https://en.wiktionary.org/wiki/%E3%82%A4), [扌](https://en.wiktionary.org/wiki/%E6%89%8C#Translingual), [于](https://en.wiktionary.org/wiki/%F0%A0%82%8C#Translingual) |
 | /tʃ/ | |
 | /l/ | [丈](https://en.wiktionary.org/wiki/%E4%B8%88#Translingual) |
-| /r/ | |
+| /r/ | [⺀](https://en.wiktionary.org/wiki/%E2%BA%80#Translingual), [八](https://en.wiktionary.org/wiki/%E5%85%AB#Translingual) |
 | /m/ | [ㅁ](https://en.wiktionary.org/wiki/%E3%85%81), [マ](https://en.wikipedia.org/wiki/Ma_(kana)), [氺](https://en.wiktionary.org/wiki/%E6%B0%BA#Translingual), [氵](https://en.wiktionary.org/wiki/%E6%B0%B5), [𠫓](https://en.wiktionary.org/wiki/%F0%A0%AB%93#Translingual) |
 | /n/ | [ヒ](https://en.wiktionary.org/wiki/%E3%83%92), [ㄴ](https://en.wiktionary.org/wiki/%E3%84%B4) |
 | /s/ | |
