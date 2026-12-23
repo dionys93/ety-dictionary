@@ -140,7 +140,7 @@
 
 | IPA | Chars |
 | --- | --- |
-| /æ/ | [牛](https://en.wiktionary.org/wiki/%F0%A0%82%92#Translingual) [牜](https://en.wiktionary.org/wiki/%E7%89%9C#Translingual) [𠂉](https://en.wiktionary.org/wiki/%F0%A0%82%89#Translingual) 十 匕 亅犭上 |
+| /æ/ | [牛](https://en.wiktionary.org/wiki/%F0%A0%82%92#Translingual) [牜](https://en.wiktionary.org/wiki/%E7%89%9C#Translingual) [𠂉](https://en.wiktionary.org/wiki/%F0%A0%82%89#Translingual) 十 亅犭上 |
 | /ɛ/ | [エ](https://en.wikipedia.org/wiki/E_(kana)), [大](https://en.wiktionary.org/wiki/%E5%A4%A7#Translingual) | 
 | /ɪ/ | [イ](https://en.wiktionary.org/wiki/%E3%82%A4), [扌](https://en.wiktionary.org/wiki/%E6%89%8C#Translingual), [于](https://en.wiktionary.org/wiki/%F0%A0%82%8C#Translingual) |
 | /i/ | [イ](https://en.wiktionary.org/wiki/%E3%82%A4), [扌](https://en.wiktionary.org/wiki/%E6%89%8C#Translingual), [于](https://en.wiktionary.org/wiki/%F0%A0%82%8C#Translingual) |
