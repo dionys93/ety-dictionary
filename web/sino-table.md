@@ -161,12 +161,12 @@
 | /kw/ | ク |
 | /h/ | [冊](https://en.wiktionary.org/wiki/%E5%86%8A), [册](https://en.wiktionary.org/wiki/%E5%86%8C), [日](https://en.wiktionary.org/wiki/%E6%97%A5#Translingual), [ホ](https://en.wiktionary.org/wiki/%E3%83%9B) |
 | /d/ | [⺈](https://en.wiktionary.org/wiki/%E2%BA%88#Translingual), [刀](https://en.wiktionary.org/wiki/%E5%88%80#Translingual), [田](https://en.wiktionary.org/wiki/%E7%94%B0#Translingual), [㇆](https://en.wiktionary.org/wiki/%E3%87%86) |
-| /t/ | |
+| /t/ | [𥫗](https://en.wiktionary.org/wiki/%F0%A5%AB%97#Translingual), [タ](https://en.wikipedia.org/wiki/Ta_(kana)), [テ](https://en.wikipedia.org/wiki/Te_(kana)) |
 | /dʒ/ | [イ](https://en.wiktionary.org/wiki/%E3%82%A4), [扌](https://en.wiktionary.org/wiki/%E6%89%8C#Translingual), [于](https://en.wiktionary.org/wiki/%F0%A0%82%8C#Translingual) |
-| /tʃ/ | |
+| /tʃ/ | [チ](https://en.wiktionary.org/wiki/%E3%83%81) |
 | /l/ | [丈](https://en.wiktionary.org/wiki/%E4%B8%88#Translingual) |
 | /r/ | [⺀](https://en.wiktionary.org/wiki/%E2%BA%80#Translingual), [八](https://en.wiktionary.org/wiki/%E5%85%AB#Translingual) |
 | /m/ | [ㅁ](https://en.wiktionary.org/wiki/%E3%85%81), [マ](https://en.wikipedia.org/wiki/Ma_(kana)), [氺](https://en.wiktionary.org/wiki/%E6%B0%BA#Translingual), [氵](https://en.wiktionary.org/wiki/%E6%B0%B5), [𠫓](https://en.wiktionary.org/wiki/%F0%A0%AB%93#Translingual) |
 | /n/ | [ヒ](https://en.wiktionary.org/wiki/%E3%83%92), [ㄴ](https://en.wiktionary.org/wiki/%E3%84%B4), [⺄](https://en.wiktionary.org/wiki/%E2%BA%84#Translingual) |
-| /s/ | [ㅅ](https://en.wikipedia.org/wiki/Siot), [从](https://en.wiktionary.org/wiki/%E4%BB%8E)(for plural) [ス](https://en.wikipedia.org/wiki/Su_(kana)), [セ](https://en.wikipedia.org/wiki/Se_(kana)), [厶](https://en.wiktionary.org/wiki/%E5%8E%B6#Translingual)(possessive) |
+| /s/ | [ㅅ](https://en.wikipedia.org/wiki/Siot), [从](https://en.wiktionary.org/wiki/%E4%BB%8E)(for plural), [ス](https://en.wikipedia.org/wiki/Su_(kana)), [セ](https://en.wikipedia.org/wiki/Se_(kana)), [厶](https://en.wiktionary.org/wiki/%E5%8E%B6#Translingual)(possessive) |
 | /z/ | [ス](https://en.wikipedia.org/wiki/Su_(kana)), [纟](https://en.wiktionary.org/wiki/%E7%BA%9F#Translingual)(plural possessive) |
