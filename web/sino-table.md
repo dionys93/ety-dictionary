@@ -158,7 +158,7 @@
 | /p/ | [ㅁ](https://en.wiktionary.org/wiki/%E3%85%81) |
 | /g/ | [ㄢ](https://en.wiktionary.org/wiki/%E3%84%A2) |
 | /k/ | [カ](https://en.wiktionary.org/wiki/%E3%82%AB), [フ](https://en.wiktionary.org/wiki/%E3%83%95) |
-| /kw/ | ク |
+| /kw/ | [ク](https://en.wiktionary.org/wiki/%E3%82%AF) |
 | /h/ | [冊](https://en.wiktionary.org/wiki/%E5%86%8A), [册](https://en.wiktionary.org/wiki/%E5%86%8C), [日](https://en.wiktionary.org/wiki/%E6%97%A5#Translingual), [ホ](https://en.wiktionary.org/wiki/%E3%83%9B) |
 | /d/ | [⺈](https://en.wiktionary.org/wiki/%E2%BA%88#Translingual), [刀](https://en.wiktionary.org/wiki/%E5%88%80#Translingual), [田](https://en.wiktionary.org/wiki/%E7%94%B0#Translingual), [㇆](https://en.wiktionary.org/wiki/%E3%87%86) |
 | /t/ | [𥫗](https://en.wiktionary.org/wiki/%F0%A5%AB%97#Translingual), [タ](https://en.wikipedia.org/wiki/Ta_(kana)), [テ](https://en.wikipedia.org/wiki/Te_(kana)) |
