@@ -140,7 +140,7 @@
 
 | IPA | Chars |
 | --- | --- |
-| /æ/ | [牛](https://en.wiktionary.org/wiki/%F0%A0%82%92#Translingual) [牜](https://en.wiktionary.org/wiki/%E7%89%9C#Translingual) [𠂉](https://en.wiktionary.org/wiki/%F0%A0%82%89#Translingual) 十 亅犭上 |
+| /æ/ | [牛](https://en.wiktionary.org/wiki/%F0%A0%82%92#Translingual) [牜](https://en.wiktionary.org/wiki/%E7%89%9C#Translingual) [𠂉](https://en.wiktionary.org/wiki/%F0%A0%82%89#Translingual), [十](https://en.wiktionary.org/wiki/%E5%8D%81), [亅](https://en.wiktionary.org/wiki/%E4%BA%85), [犭](https://en.wiktionary.org/wiki/%E7%8A%AD), [上](https://en.wiktionary.org/wiki/%E4%B8%8A) |
 | /ɛ/ | [エ](https://en.wikipedia.org/wiki/E_(kana)), [大](https://en.wiktionary.org/wiki/%E5%A4%A7#Translingual) | 
 | /ɪ/ | [イ](https://en.wiktionary.org/wiki/%E3%82%A4), [扌](https://en.wiktionary.org/wiki/%E6%89%8C#Translingual), [于](https://en.wiktionary.org/wiki/%F0%A0%82%8C#Translingual) |
 | /i/ | [イ](https://en.wiktionary.org/wiki/%E3%82%A4), [扌](https://en.wiktionary.org/wiki/%E6%89%8C#Translingual), [于](https://en.wiktionary.org/wiki/%F0%A0%82%8C#Translingual) |
@@ -160,7 +160,7 @@
 | /k/ | [カ](https://en.wiktionary.org/wiki/%E3%82%AB) |
 | /kw/ | ク |
 | /h/ | [冊](https://en.wiktionary.org/wiki/%E5%86%8A), [册](https://en.wiktionary.org/wiki/%E5%86%8C), [日](https://en.wiktionary.org/wiki/%E6%97%A5#Translingual), [ホ](https://en.wiktionary.org/wiki/%E3%83%9B) |
-| /d/ | [⺈](https://en.wiktionary.org/wiki/%E2%BA%88#Translingual), [刀](https://en.wiktionary.org/wiki/%E5%88%80#Translingual), [田](https://en.wiktionary.org/wiki/%E7%94%B0#Translingual), [𠂉](https://en.wiktionary.org/wiki/%F0%A0%82%89#Translingual), [㇆](https://en.wiktionary.org/wiki/%E3%87%86) |
+| /d/ | [⺈](https://en.wiktionary.org/wiki/%E2%BA%88#Translingual), [刀](https://en.wiktionary.org/wiki/%E5%88%80#Translingual), [田](https://en.wiktionary.org/wiki/%E7%94%B0#Translingual), [㇆](https://en.wiktionary.org/wiki/%E3%87%86) |
 | /t/ | |
 | /dʒ/ | [イ](https://en.wiktionary.org/wiki/%E3%82%A4), [扌](https://en.wiktionary.org/wiki/%E6%89%8C#Translingual), [于](https://en.wiktionary.org/wiki/%F0%A0%82%8C#Translingual) |
 | /tʃ/ | |
